@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://openclipart.org/image/300px/svg_to_png/38449/58294main-The.Brain.in.Space-page-111-experiment-3d-2.png&disposition=attachment)
+![](http://akphoto1.ask.fm/917/343/497/-239996981-1tot61p-cmg15dkeshrdp8a/original/avatar.jpg)
 
 
 ### Tiedot
