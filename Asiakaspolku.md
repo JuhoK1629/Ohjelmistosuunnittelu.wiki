@@ -4,7 +4,6 @@
 - Opiskelija tekee työnsä valmiiksi
 - Opiskelija kirjautuu arviointi-ohjelmaan sisään
 - Sitten opiskelija lataa opinnäytetyönsä ohjelmaan.
-
 - Opinnäytetyön ohjaaja tarkastaa työn ja antaa siitä korjausehdotukset jos on tarve
 
  - Jos työ on puuttellinen
