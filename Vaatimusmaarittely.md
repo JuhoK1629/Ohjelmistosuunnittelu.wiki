@@ -3,10 +3,10 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina]()
+* [Asiakastarina](Asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](Asiakasprofiili 1)
 * [Sidosryhmäkuva](Sidosryhmäkuva)
-* [Asiakaspolku](Asiakaspolku)
+* [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
