@@ -1,5 +1,5 @@
-- Opiskelija kirjautuu arviointi-ohjelmaan sisään
-- Sitten opiskelija lataa opinnäytetyönsä ohjelmaan.
++ Opiskelija kirjautuu arviointi-ohjelmaan sisään
++ Sitten opiskelija lataa opinnäytetyönsä ohjelmaan.
 
 - Opinnäytetyön ohjaaja tarkastaa työn ja antaa siitä korjausehdotukset jos on tarve
 
