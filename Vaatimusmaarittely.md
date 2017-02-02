@@ -41,14 +41,6 @@
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-### Suorituskyky? (Performance)
-
-### Luotettavuus?
-
-### Tietoturva?
-
-### Käytettävyys
-
 ## Palvelu MockUp-prototyyppi
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
@@ -57,23 +49,10 @@
 
 # Palvelun/ohjelmiston arkkitehtuuri 
 
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
 # Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
 
 ER-kaavio
 
 # Testauksen vaatimukset (Testing requirements)
 
-### Testattavuus
-
 # Tunnistetut riskit ja testikohteet
-
-### Dokumentit, standardit ja lähteet
-
-
-
