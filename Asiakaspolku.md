@@ -1,1 +1,3 @@
-asd
+- Opiskelija kirjautuu arviointi-ohjelmaan sisään ja lataa opinnäytetyönsä ohjelmaan.
+- Opinnäytetyön 1. ohjaaja tarkastaa työn kielen ja antaa siitä korjausehdotukset jos on tarve
+ - 
