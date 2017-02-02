@@ -3,9 +3,12 @@
 
 - Opinnäytetyön ohjaaja tarkastaa työn ja antaa siitä korjausehdotukset jos on tarve
 
--Jos työn on puuttellinen
+- Jos työn on puuttellinen
    - Opiskelija jatkaa työtään ehdotusten mukaan, kunnes se on hyväksyttävässä kunnossa
    - Kun työ on täyttänyt vaatimukset hän saa numeron
 
 - Jos työ on hyvä
-   - Opiskelija saa numeron suorilta
+   - Urkundilla tarkastus
+   - Seminaari aiheesta
+   - Työn arkistointi
+   - Opiskelija saa numeron
