@@ -1,3 +1,11 @@
-- Opiskelija kirjautuu arviointi-ohjelmaan sisään ja lataa opinnäytetyönsä ohjelmaan.
-- Opinnäytetyön 1. ohjaaja tarkastaa työn kielen ja antaa siitä korjausehdotukset jos on tarve
- - 
+- Opiskelija kirjautuu arviointi-ohjelmaan sisään
+- Sitten opiskelija lataa opinnäytetyönsä ohjelmaan.
+
+- Opinnäytetyön ohjaaja tarkastaa työn ja antaa siitä korjausehdotukset jos on tarve
+
+-Jos työn on puuttellinen
+ - Opiskelija jatkaa työtään ehdotusten mukaan, kunnes se on hyväksyttävässä kunnossa
+ - Kun työ on täyttänyt vaatimukset hän saa numeron
+
+- Jos työn on hyvä
+ - Opiskelija saa numeron suorilta
