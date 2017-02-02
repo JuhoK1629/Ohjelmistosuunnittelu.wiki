@@ -5,7 +5,7 @@
 
  - Jos työn on puuttellinen
    - Opiskelija jatkaa työtään ehdotusten mukaan, kunnes se on hyväksyttävässä kunnossa
-   - Kun työ on täyttänyt vaatimukset hän saa numeron
+    - Kun työ on täyttänyt vaatimukset hän saa numeron
 
  - Jos työ on hyvä
     - Urkundilla tarkastus
