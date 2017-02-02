@@ -12,3 +12,5 @@
     - Seminaari aiheesta
     - Työn arkistointi
     - Opiskelija saa numeron
+
+- Valmistuminen
