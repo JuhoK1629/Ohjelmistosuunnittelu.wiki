@@ -42,7 +42,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 - Valmistuminen
 ## Sidosryhmäkuva
-![](imgur.com/a/MVFIR)
+![](http://i.imgur.com/Xwa9zXe.png)
 ## Asiakaspolku (Customer Journey)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
