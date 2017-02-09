@@ -41,6 +41,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
     - Opiskelija saa numeron
 
 - Valmistuminen
+
 ## Sidosryhmäkuva
 ![](http://i.imgur.com/Xwa9zXe.png)
 ## Asiakaspolku (Customer Journey)
