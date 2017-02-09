@@ -18,9 +18,9 @@
 * [Lähteet]()
 
 ## Johdatus
-
+Työn tilaaja (Karo Saharinen) on pyytänyt, että hänelle suunniteltaisiin järjestelmä, jonka toiminto olisi päättötyön arviointi.
 ### Palvelukuvaus
-
+Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen askel on, että käyttäjä: Oppilas submittaa järjestelmään päättötyöehdotuksen, joka menee automaattisesti siitä vaiheittain eteenpäin, ensin KV-vastaavalle, joka lähettää sen eteenpäin ohjaajille (2kpl) työn hyväksymisen jälkeen. Pääohjaaja neuvottelee päättötyöstä opiskelijan kanssa, kunnes lopullinen versio on valittu ja tämä lähetetään kakkos ohjaajalle, joka tarkastaa päättötyön läpi ja lähettää vielä viimeiset korjausehdotukset. Opiskelija korjaa viimeiset ehdotukset ja lähettää korjatun version arviointiin. Arviointikone lähettää sähköpostia kaikille arvioijille joissa on linkki arvionti lomakkeeseen, vastaukset saatuaan arviointi kone lähettää arvostelun eteenpäin, arviointijärjestelmän ulkopuolelle.
 ### Vaatimusmäärittelytyön tilaaja
 
 ### Vaatimusmäärittelyn toimittaja
