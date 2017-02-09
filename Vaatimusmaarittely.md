@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [Sidosryhmät ja profiilikuvaukset](Asiakasprofiili 1)
+* [Asiakasprofiili 1](Asiakasprofiili 1)
 * [Asiakastarina](Asiakastarina)
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
