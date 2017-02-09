@@ -41,10 +41,8 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
     - Opiskelija saa numeron
 
 - Valmistuminen
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
-
-## Sidosryhmäkuva (Stakeholder map)
-
+## Sidosryhmäkuva
+![](http://imgur.com/a/MVFIR)
 ## Asiakaspolku (Customer Journey)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
