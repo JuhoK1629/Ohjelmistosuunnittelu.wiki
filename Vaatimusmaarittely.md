@@ -30,12 +30,11 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 ## Asiakasprofiilit
 [Jaakko Oja](Jaakko Oja (Opiskelija))
-- [Jasse Ranta](Jasse Ranta (Opiskelija))
-- [Kalle Tie](Kalle Tie(Opiskelija))
-- [Olavi Joki](Olavi Joki (Ohjaaja))
-- [Ville Kulma](Ville Kulma (Koulutusvastaava))
-- [Kovan luokan häkkeri](Kovan luokan häkkeri (Uhka))
-
+[Jasse Ranta](Jasse Ranta (Opiskelija))
+[Kalle Tie](Kalle Tie(Opiskelija))
+[Olavi Joki](Olavi Joki (Ohjaaja))
+[Ville Kulma](Ville Kulma (Koulutusvastaava))
+[Kovan luokan häkkeri](Kovan luokan häkkeri (Uhka))
 ## Asiakaspolku (Customer Journey)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
