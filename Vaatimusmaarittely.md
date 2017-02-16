@@ -29,7 +29,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ![](http://i.imgur.com/Xwa9zXe.png)
 
 ## Asiakasprofiilit
-![]()
+![Jaakko Oja](Jaakko Oja)
 ## Asiakaspolku (Customer Journey)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
