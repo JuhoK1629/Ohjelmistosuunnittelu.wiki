@@ -2,12 +2,11 @@ TTOS0100 Kurssin harjoitustyö HT0
 
 Tämä on harjoitustyön etusivu
 
-# XXXX-palvelun vaatimusmäärittely
+# Karo Saharisen arviointijärjestelmän vaatimusmäärittely
 
 ### Tiedot
 
-* K1629
-* Versionumero X.Y.Z
+* Versionumero 0.0
 * [Linkki vaatimusmäärittelyyn](Vaatimusmaarittely)
 
 
