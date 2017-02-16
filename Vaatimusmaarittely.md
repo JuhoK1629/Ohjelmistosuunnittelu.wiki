@@ -37,7 +37,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 - [Kovan luokan häkkeri (Uhka)](Kovan luokan häkkeri)  
 
 ## Asiakaspolku (Customer Journey)
-
+![](http://i.imgur.com/1JqrZuG.png)
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 ## Yleiset käyttötapaukset (General Use Cases)
