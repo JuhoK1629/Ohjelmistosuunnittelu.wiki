@@ -35,6 +35,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 - [Olavi Joki (Ohjaaja)](Olavi Joki)  
 - [Ville Kulma (Koulutusvastaava)](Ville Kulma)  
 - [Kovan luokan häkkeri (Uhka)](Kovan luokan häkkeri)  
+
 ## Asiakaspolku (Customer Journey)
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
