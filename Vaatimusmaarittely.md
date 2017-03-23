@@ -29,7 +29,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ![](http://i.imgur.com/Xwa9zXe.png)
 
 ### Asiakasprofiilit
-- [[Jaakko Oja (Opiskelija)|Jaakko Oja)]]
+- [[Jaakko Oja (Opiskelija)|Jaakko Oja]]
 - [Jasse Ranta (Opiskelija)](Jasse Ranta)  
 - [Kalle Tie (Opiskelija)](Kalle Tie)  
 - [Olavi Joki (Ohjaaja)](Olavi Joki)  
