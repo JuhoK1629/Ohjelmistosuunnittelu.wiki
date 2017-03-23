@@ -38,6 +38,12 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 ## Asiakaspolku (Customer Journey)
 ![](http://i.imgur.com/1JqrZuG.png)
+
+## Use Case 1
+![](http://i.imgur.com/CHupYC1.png)
+
+
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 ## Yleiset käyttötapaukset (General Use Cases)
