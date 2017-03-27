@@ -39,8 +39,9 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ## Asiakaspolku (Customer Journey)
 ![](http://i.imgur.com/1JqrZuG.png)
 
-## Use Case 1
+## Käyttötapauksia
 ![](http://i.imgur.com/CHupYC1.png)
+![](http://imgur.com/YTQL5WU.png)
 
 
 
