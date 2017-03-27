@@ -40,6 +40,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ![](http://i.imgur.com/1JqrZuG.png)
 
 ## Käyttötapauksia
+# Työn tekemisen käyttötapaus
 ![](http://i.imgur.com/CHupYC1.png)
 ![](http://imgur.com/YTQL5WU.png)
 
