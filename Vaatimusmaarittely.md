@@ -49,11 +49,11 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|:-:|
-| TV001 | Arviointityökalun käyttö pitää olla opastettu selvästi | Käytettävyys
-| REQ00x | Vaatimus? | Käytettävyys
-| REQ00x | Vaatimus? | Käytettävyys
-| REQ00x | Vaatimus? | Käytettävyys
-| REQ00x | Vaatimus? | Käytettävyys
+| TV001 | Arviointityökalun käyttö pitää olla opastettu selvästi | Käytettävyys |
+| REQ00x | Vaatimus? | Käytettävyys |
+| REQ00x | Vaatimus? | Käytettävyys |
+| REQ00x | Vaatimus? | Käytettävyys |
+| REQ00x | Vaatimus? | Käytettävyys |
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
