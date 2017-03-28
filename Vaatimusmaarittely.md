@@ -61,7 +61,16 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 | TV008 | Koko järjestelmällä tulee olla vähintään yksi Admin-käyttäjä jolla on oikeudet muokata muita käyttäjiä ja niiden oikeuksia | Käytettävyys | Kuka vastaa | 
 | TV009 | Opiskelija pystyy lataamaan aikaisemmat versiot järjestelmästä | Käytettävyys | Kuka vastaa |
 | TV010 | Järjestelmän tulee aina ilmoittaa kuittaukset kaikille osapuolille | Käytettävyys | Kuka vastaa | 
+
+## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| ETV001 | Järjestelmän pitää toimia kaikilla selaimilla samanlaisesti |
+| ETV002 | Järjestelmää voi käyttää muillakin kielillä kuin suomi esim. englanti,ruotsi  |
+| ETV003 | Arviointityökalun käyttö ei voi olla monimutkainen  |
+| ETV004 | Arviointityökalun toimintoja voidaan ohjeistaa "ajatuskuplilla"  |
+| ETV005 | Arviointityökalun ulkoasu pitää olla asiallinen  |
+
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
