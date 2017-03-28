@@ -49,17 +49,18 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| TV001 | Arviointityökalun käyttö pitää olla opastettu tarpeeksi selvästi | Käytettävyys | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | kategoria |
+|:-:|:-:|:-:|
+| TV001 | Järjestelmän käyttö pitää olla opastettu tarpeeksi selvästi | Käytettävyys | Kuka vastaa | 
 | TV002 | Järjestelmän tulee ilmoittaa kaikille osapuolille jos työn tarkistusta ei ole suoritettu tietyllä aikavälillä | Käytettävyys | Kuka vastaa | 
 | TV003 | Epäselvissä kohdissa täytyy olla joku, joka osaa ohjata miten jatketaan | Käytettävyys | Kuka vastaa | 
 | TV004 | Opiskelija ei pysty näkemään muiden töitä | Käytettävyys | Kuka vastaa | 
-| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina | Käytettävyys | Kuka vastaa | 
-| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina | Käytettävyys | Kuka vastaa | 
-| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina | Käytettävyys | Kuka vastaa | 
-| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina | Käytettävyys | Kuka vastaa | 
-| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina | Käytettävyys | Kuka vastaa | 
+| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina järjestelmään | Käytettävyys | Kuka vastaa | 
+| TV006 | Arvioitava työ on mahdollista lukea järjestelmän sisällä ilman sen lataamista tietokoneelle | Käytettävyys | Kuka vastaa | 
+| TV007 | Työn pystyy arvioimaan vain siihe valtuutetut käyttäjät | Käytettävyys | Kuka vastaa | 
+| TV008 | Koko järjestelmällä tulee olla vähintään yksi Admin-käyttäjä jolla on oikeudet muokata muita käyttäjiä ja niiden oikeuksia | Käytettävyys | Kuka vastaa | 
+| TV009 | Opiskelija pystyy lataamaan aikaisemmat versiot järjestelmästä | Käytettävyys | Kuka vastaa |
+| TV010 | Järjestelmän tulee aina ilmoittaa kuittaukset kaikille osapuolille | Käytettävyys | Kuka vastaa | 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
