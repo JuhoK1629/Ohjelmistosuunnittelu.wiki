@@ -47,8 +47,6 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | TV001 | Järjestelmän käyttö pitää olla opastettu tarpeeksi selvästi | Käytettävyys | Kuka vastaa | 
