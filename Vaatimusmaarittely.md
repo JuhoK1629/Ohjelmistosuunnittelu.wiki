@@ -47,13 +47,15 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria |
+## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| TV001 | Arviointityökalun käyttö pitää olla opastettu selvästi | Käytettävyys |
-| REQ00x | Vaatimus? | Käytettävyys |
-| REQ00x | Vaatimus? | Käytettävyys |
-| REQ00x | Vaatimus? | Käytettävyys |
-| REQ00x | Vaatimus? | Käytettävyys |
+| TV001 | Arviointityökalun käyttö pitää olla opastettu tarpeeksi selvästi | Käytettävyys | Kuka vastaa | 
+| TV002 | Järjestelmän tulee ilmoittaa kaikille osapuolille jos työn tarkistusta ei ole suoritettu | Käytettävyys | Kuka vastaa | 
+| TV003 | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| TV004 | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| TV005 | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
