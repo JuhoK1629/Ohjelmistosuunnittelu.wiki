@@ -49,8 +49,8 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-| Id | Vaatimuksen kuvaus | kategoria |
-|:-:|:-:|:-:|
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
 | TV001 | Järjestelmän käyttö pitää olla opastettu tarpeeksi selvästi | Käytettävyys | Kuka vastaa | 
 | TV002 | Järjestelmän tulee ilmoittaa kaikille osapuolille jos työn tarkistusta ei ole suoritettu tietyllä aikavälillä | Käytettävyys | Kuka vastaa | 
 | TV003 | Epäselvissä kohdissa täytyy olla joku, joka osaa ohjata miten jatketaan | Käytettävyys | Kuka vastaa | 
