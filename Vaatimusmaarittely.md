@@ -52,11 +52,14 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
 | TV001 | Arviointityökalun käyttö pitää olla opastettu tarpeeksi selvästi | Käytettävyys | Kuka vastaa | 
-| TV002 | Järjestelmän tulee ilmoittaa kaikille osapuolille jos työn tarkistusta ei ole suoritettu | Käytettävyys | Kuka vastaa | 
-| TV003 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| TV004 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| TV005 | Vaatimus? | Käytettävyys | Kuka vastaa | 
-
+| TV002 | Järjestelmän tulee ilmoittaa kaikille osapuolille jos työn tarkistusta ei ole suoritettu tietyllä aikavälillä | Käytettävyys | Kuka vastaa | 
+| TV003 | Epäselvissä kohdissa täytyy olla joku, joka osaa ohjata miten jatketaan | Käytettävyys | Kuka vastaa | 
+| TV004 | Opiskelija ei pysty näkemään muiden töitä | Käytettävyys | Kuka vastaa | 
+| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina | Käytettävyys | Kuka vastaa | 
+| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina | Käytettävyys | Kuka vastaa | 
+| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina | Käytettävyys | Kuka vastaa | 
+| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina | Käytettävyys | Kuka vastaa | 
+| TV005 | Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina | Käytettävyys | Kuka vastaa | 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
 
