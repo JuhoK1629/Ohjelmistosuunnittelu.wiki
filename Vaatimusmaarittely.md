@@ -45,28 +45,17 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ### Työn arvioinnin käyttötapaus
 ![](http://imgur.com/YTQL5WU.png)
 
+## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
+| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+|:-:|:-:|:-:|:-:|
+| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
 
-## Yleiset käyttötapaukset (General Use Cases)
-
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
-## Palvelu MockUp-prototyyppi
-
-## Tärkeimmät tunnistetut ominaisuudet (Features)
-
-## Julkaisun suunnitelma
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-ER-kaavio
-
-# Testauksen vaatimukset (Testing requirements)
-
-# Tunnistetut riskit ja testikohteet
