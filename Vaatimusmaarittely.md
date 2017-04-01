@@ -42,7 +42,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ## Käyttötapauksia
 ### Työn tekemisen käyttötapaus [[Linkki | Käyttötapaus 1]]
 ![](http://i.imgur.com/CHupYC1.png)
-### Työn arvioinnin käyttötapaus
+### Työn arvioinnin käyttötapaus [[Linkki | Käyttötapaus 2]]
 ![](http://imgur.com/YTQL5WU.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
