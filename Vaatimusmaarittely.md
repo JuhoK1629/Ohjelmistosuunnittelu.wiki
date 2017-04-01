@@ -72,5 +72,5 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ## Ominaisuudet
 
 [[Ominaisuus 1 | Ominaisuus 1]]
-[[Ominaisuus 2 | Ominaisuus 2]]
+[[Ominaisuus 2 | Ominaisuus 2]]  
 
