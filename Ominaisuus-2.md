@@ -6,8 +6,8 @@ Ohjaaja voi lähettää oppilaalle yhden tai useamman korjausehdotus-viestin jä
 
 ## Ominaisuuden toiminnallinen vaatimus
 
-Ohjaaja voi lähettää useamman kuin yhden korjausehdotuksen kerralla
+- Ohjaaja voi lähettää useamman kuin yhden korjausehdotuksen kerralla
 
 ## Ominaisuuden ei-toiminnallinen vaatimus
 
-Korjausehdotukset lähetetään myös oppilaan sähköpostiin, jossa on linkki jolla oppilas kuittaa sen nähdyksi
+- Korjausehdotukset lähetetään myös oppilaan sähköpostiin, jossa on linkki jolla oppilas kuittaa sen nähdyksi
