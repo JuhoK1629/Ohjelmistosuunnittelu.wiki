@@ -40,7 +40,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ![](http://i.imgur.com/1JqrZuG.png)
 
 ## Käyttötapauksia
-### Työn tekemisen käyttötapaus [[Linkki | Käyttötapaus1]]
+### Työn tekemisen käyttötapaus [[Linkki | Käyttötapaus 1]]
 ![](http://i.imgur.com/CHupYC1.png)
 ### Työn arvioinnin käyttötapaus
 ![](http://imgur.com/YTQL5WU.png)
