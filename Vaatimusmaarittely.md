@@ -30,11 +30,11 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 ### Asiakasprofiilit
 - [[Jaakko Oja (Opiskelija)|Profiili1 Jaakko Oja]]
-- [[Jasse Ranta (Opiskelija)|Jasse Ranta]]  
-- [[Kalle Tie (Opiskelija)|Kalle Tie]]  
-- [[Olavi Joki (Ohjaaja)|Olavi Joki]]  
-- [[Ville Kulma (Koulutusvastaava)|Ville Kulma]]  
-- [[Kovan luokan häkkeri (Uhka)|Kovan luokan häkkeri]]  
+- [[Jasse Ranta (Opiskelija)|Profiili2 Jasse Ranta]]  
+- [[Kalle Tie (Opiskelija)|Profiili3 Kalle Tie]]  
+- [[Olavi Joki (Ohjaaja)|Profiili4 Olavi Joki]]  
+- [[Ville Kulma (Koulutusvastaava)|Profiili5 Ville Kulma]]  
+- [[Kovan luokan häkkeri (Uhka)|Profiili6 Kovan luokan häkkeri]]  
 
 ## Asiakaspolku (Customer Journey)
 ![](http://i.imgur.com/1JqrZuG.png)
