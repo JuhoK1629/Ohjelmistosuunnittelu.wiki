@@ -69,6 +69,8 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 | ETV004 | Arviointityökalun toimintoja voidaan ohjeistaa "ajatuskuplilla"  |
 | ETV005 | Arviointityökalun ulkoasu pitää olla asiallinen  |
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
+## Ominaisuudet
+
+
 
 
