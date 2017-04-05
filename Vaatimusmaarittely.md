@@ -68,7 +68,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ## Testitapaukset
 | Id | Testin kuvaus |
 |:-:|:-:|
-| TTI001 | Sisäänkirjautuminen |
+| [[TTI001 || Testitapaus 1]] | Sisäänkirjautuminen |
 | TTI002 | Uloskirjautuminen |
 | TTI003 | Työn lataus järjestelmään |
 | TTI004 | Arvionti prosessi |
