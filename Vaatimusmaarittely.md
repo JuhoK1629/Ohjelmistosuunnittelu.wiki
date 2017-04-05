@@ -56,6 +56,12 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 | ETTV001 | Yhteyden pitää olla aina HTTPS |
 | ETTV002 | Kirjautuessa kysytään tunnistus esim. JAMK:in tunnuksilla |
 
+## Palvelun ei-toiminnallisia suorituskykyvaatimuksia
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| ETSV001 | Palvelun sivujen pitää latautua tietyssä ajassa esim. 3s |
+| ETSV002 | Palvelun kaikki toiminnot tulee toimia kaikissa selaimissa |
+
 ## Ominaisuudet
 
 [[Ominaisuus 1 | Ominaisuus 1]]  
