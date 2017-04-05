@@ -26,7 +26,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ### Työn arvioinnin käyttötapaus [[Linkki | Käyttötapaus 2]]
 ![](http://imgur.com/YTQL5WU.png)
 
-## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
+## Palveluun liittyvät toiminnalliset vaatimukset
 
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
@@ -41,7 +41,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 | TV009 | Opiskelija pystyy lataamaan aikaisemmat versiot järjestelmästä | Käytettävyys | Kuka vastaa |
 | TV010 | Järjestelmän tulee aina ilmoittaa kuittaukset kaikille osapuolille | Käytettävyys | Kuka vastaa | 
 
-## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
+## Palveluun liittyvät ei-toiminnalliset vaatimukset
 | Id | Vaatimuksen kuvaus |
 |:-:|:-:|
 | ETV001 | Järjestelmän pitää toimia kaikilla selaimilla samanlaisesti |
@@ -49,6 +49,12 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 | ETV003 | Arviointityökalun käyttö ei voi olla monimutkainen  |
 | ETV004 | Arviointityökalun toimintoja voidaan ohjeistaa "ajatuskuplilla"  |
 | ETV005 | Arviointityökalun ulkoasu pitää olla asiallinen  |
+
+## Palvelun ei-toimminalliset tietoturvavaatimukset
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| ETTV001 | Yhteyden pitää olla aina HTTPS |
+| ETTV002 | Kirjautuessa kysytään tunnistus esim. JAMK:in tunnuksilla |
 
 ## Ominaisuudet
 
