@@ -80,6 +80,6 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ## Tärkeimmät ominaisuudet
 | Ominaisuus | Prioriteetti |
 |:-:|:-:|
-|[[Ominaisuus 1 | Ominaisuus 1]]|
-|[[Ominaisuus 2 | Ominaisuus 2]]|
-|[[Ominaisuus 3 | Ominaisuus 3]]|
+|[[Ominaisuus 1 | Ominaisuus 1]]| 1 |
+|[[Ominaisuus 2 | Ominaisuus 2]]| 1 |
+|[[Ominaisuus 3 | Ominaisuus 3]]| 2 |
