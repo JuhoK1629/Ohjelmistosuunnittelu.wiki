@@ -38,7 +38,7 @@ Näkymänä sivu jolta pystyy lähettämään työn järjestelmään tietyn tyyp
 
 ### Testin lopputilanne
 
--Työ lähetetty, ilmoitukset vastaanotettu
+- Työ lähetetty, ilmoitukset vastaanotettu
 
 ### Testin tulos
 
