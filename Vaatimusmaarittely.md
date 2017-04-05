@@ -5,26 +5,7 @@ Työn tilaaja (Karo Saharinen) on pyytänyt, että hänelle suunniteltaisiin jä
 ### Palvelukuvaus
 Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen askel on, että käyttäjä: Oppilas submittaa järjestelmään päättötyöehdotuksen, joka menee automaattisesti siitä vaiheittain eteenpäin, ensin KV-vastaavalle, joka lähettää sen eteenpäin ohjaajille (2kpl) työn hyväksymisen jälkeen. Pääohjaaja neuvottelee päättötyöstä opiskelijan kanssa, kunnes lopullinen versio on valittu ja tämä lähetetään kakkos ohjaajalle, joka tarkastaa päättötyön läpi ja lähettää vielä viimeiset korjausehdotukset. Opiskelija korjaa viimeiset ehdotukset ja lähettää korjatun version arviointiin. Arviointikone lähettää sähköpostia kaikille arvioijille joissa on linkki arvionti lomakkeeseen, vastaukset saatuaan arviointi kone lähettää arvostelun eteenpäin, arviointijärjestelmän ulkopuolelle.
 ## Asiakastarina
-- Opiskelija aloittaa opinnäytetyön tekemisen
-- Opiskelijalle määrätään ohjaavat opettajat
-- Työn aihe hyväksytään
-- Opiskelija tekee työnsä valmiiksi
-- Opiskelija kirjautuu arviointi-ohjelmaan sisään
-- Sitten opiskelija lataa opinnäytetyönsä ohjelmaan.
-- Opinnäytetyön ohjaaja tarkastaa työn ja antaa siitä korjausehdotukset jos on tarve
-
- - Jos työ on puuttellinen
-    - Opiskelija jatkaa työtään ehdotusten mukaan, kunnes se on hyväksyttävässä kunnossa
-    - Kun työ on täyttänyt vaatimukset hän saa numeron
-
- - Jos työ on hyvä
-    - Urkundilla tarkastus
-    - Seminaari aiheesta
-    - Työn arkistointi
-    - Opiskelija saa numeron
-
-- Valmistuminen
-
+[[Linkki asiakastarinaan | Asiakastarina Opiskelija]]
 ## Sidosryhmäkuva
 ![](http://i.imgur.com/Xwa9zXe.png)
 
