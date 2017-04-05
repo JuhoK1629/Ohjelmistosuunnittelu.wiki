@@ -25,4 +25,5 @@ Sovellus on päällä ja näkymänä on kirjautumissivu, jossa on tyhjät teksti
 ### Testiaskeleet
 
 | Testiaskel | Odotettu tulos |
-|:|:|
+|:-:|:-:|
+| Kirjoita tunnukset tekstikenttiin | |
