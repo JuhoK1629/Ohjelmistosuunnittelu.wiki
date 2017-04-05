@@ -76,7 +76,7 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 
 ## Mockup-toteutus
 
-[[Linkki mockuppiin | https://www.fluidui.com/editor/live/livePreview/cF9MTzNLZVBMVjhFQ2U1dzlIUlJNVldNRE12THlpeW5GUg===]]
+[[Linkki mockuppiin | https://www.fluidui.com/editor/live/livePreview/cF9MTzNLZVBMVjhFQ2U1dzlIUlJNVldNRE12THlpeW5GUg==]]
 ## Ominaisuudet
 
 [[Ominaisuus 1 | Ominaisuus 1]]  
