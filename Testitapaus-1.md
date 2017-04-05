@@ -36,6 +36,9 @@ Sovellus on päällä ja näkymänä on kirjautumissivu, jossa on tyhjät teksti
 - Tunnusten pitää vastata toisiaan (Käyttätunnus ja salasana)
 - Kirjautumisen jälkeen käyttäjä saa oikean näkymän (Opettaja/oppilas)
 
+### Testin lopputilanne
+
+- Kaikki kirjautumis yritykset onnistuivat ja antoivat oikean näkymän
 ### Testin tulos
 
 - Testi onnistuu vaatimusten mukaisesti
