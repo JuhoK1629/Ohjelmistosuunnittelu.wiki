@@ -65,6 +65,14 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 | ETSV001 | Palvelun sivujen pitää latautua tietyssä ajassa esim. 3s |
 | ETSV002 | Palvelun kaikki toiminnot tulee toimia kaikissa selaimissa |
 
+## Testitapaukset
+| Id | Testin kuvaus |
+|:-:|:-:|
+| TTI001 | Sisäänkirjautuminen |
+| TTI002 | Uloskirjautuminen |
+| TTI003 | Työn lataus järjestelmään |
+| TTI004 | Arvionti prosessi |
+| TTI005 | Salasanan vaihto |
 ## Ominaisuudet
 
 [[Ominaisuus 1 | Ominaisuus 1]]  
