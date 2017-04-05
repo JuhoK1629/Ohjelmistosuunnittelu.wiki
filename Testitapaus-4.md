@@ -18,6 +18,9 @@
 
 Testin tavoitteena on kokeilla, että ohjaajat voivat arvioida työn.
 
+### Linkit
+- Vaatimus: TV007 Työn pystyy arvioimaan vain siihe valtuutetut käyttäjät
+
 ### Alkutilanne
 
 Sovellus on päällä ja näkymänä on arviointisivulla, tätä varten opiskelijan työ pitää olla ladattuna jo valmiiksi järjestelmään ja siitä on tullut ilmoitus.
