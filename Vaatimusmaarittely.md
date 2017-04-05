@@ -74,6 +74,9 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 | [[TTI004 | Testitapaus 4]] | Arvionti prosessi |
 | [[TTI005 | Testitapaus 5]] | Salasanan vaihto |
 
+## Mockup-toteutus
+
+![Linkki mockuppiin](https://www.fluidui.com/editor/live/livePreview/cF9MTzNLZVBMVjhFQ2U1dzlIUlJNVldNRE12THlpeW5GUg==)
 ## Ominaisuudet
 
 [[Ominaisuus 1 | Ominaisuus 1]]  
