@@ -18,6 +18,10 @@
 
 Testin tavoitteena on kokeilla, että työ pystytään lähettämään järjestelmään ja se tulee kaikille osapuolille nähtäväksi
 
+### Linkit
+
+- Vaatimus: TV005 Opiskelija pystyy lataamaan työnsä tiettyinä tiedostomuotoina järjestelmään
+
 ### Alkutilanne
 
 Näkymänä sivu jolta pystyy lähettämään työn järjestelmään tietyn tyyppisenä tiedostona
