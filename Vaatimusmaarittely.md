@@ -26,6 +26,9 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ### Työn arvioinnin käyttötapaus [[Linkki | Käyttötapaus 2]]
 ![](http://imgur.com/YTQL5WU.png)
 
+## Touchpoint
+![](http://imgur.com/fDUCTpa.png)
+
 ## Palveluun liittyvät toiminnalliset vaatimukset
 
 | Id | Vaatimuksen kuvaus |
