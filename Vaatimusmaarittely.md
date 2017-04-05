@@ -69,10 +69,10 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 | Id | Testin kuvaus |
 |:-:|:-:|
 | [[TTI001 | Testitapaus 1]] | Sisäänkirjautuminen |
-| [[TTI001 | Testitapaus 2]] | Uloskirjautuminen |
-| [[TTI001 | Testitapaus 3]] | Työn lataus järjestelmään |
-| [[TTI001 | Testitapaus 4]] | Arvionti prosessi |
-| [[TTI001 | Testitapaus 5]] | Salasanan vaihto |
+| [[TTI002 | Testitapaus 2]] | Uloskirjautuminen |
+| [[TTI003 | Testitapaus 3]] | Työn lataus järjestelmään |
+| [[TTI004 | Testitapaus 4]] | Arvionti prosessi |
+| [[TTI005 | Testitapaus 5]] | Salasanan vaihto |
 
 ## Ominaisuudet
 
