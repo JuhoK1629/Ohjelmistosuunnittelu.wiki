@@ -18,6 +18,9 @@
 
 Testin tavoitteena on kokeilla, että oppilas saa oppilasnäkymän ja opettaja saa opettajanäkymän sovelluksessa.
 
+### Linkit
+- Vaatimus: ETTV002 Kirjautuessa pitää tunnistautua
+
 ### Alkutilanne
 
 Sovellus on päällä ja näkymänä on kirjautumissivu, jossa on tyhjät tekstikentät tunnuksella ja salasanalle
