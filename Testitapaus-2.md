@@ -34,6 +34,10 @@ Sovelluksessa uloskirjautumisen näkymä
 
 - Kirjautuminen ulos vie käyttäjän takaisin etusivulle
 
+### Testin lopputilanne
+
+- Käyttäjä on järjestelmän etusivulla
+
 ### Testin tulos
 
 - Testi onnistuu vaatimusten mukaisesti
