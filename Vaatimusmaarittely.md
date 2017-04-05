@@ -77,8 +77,9 @@ Asiakas haluaa mahdollisimman automatisoidun järjestelmän, jossa ensimmäinen 
 ## Mockup-toteutus
 
 [[Linkki mockuppiin | https://www.fluidui.com/editor/live/livePreview/cF9MTzNLZVBMVjhFQ2U1dzlIUlJNVldNRE12THlpeW5GUg==]]
-## Ominaisuudet
-
-[[Ominaisuus 1 | Ominaisuus 1]]  
-[[Ominaisuus 2 | Ominaisuus 2]]  
-[[Ominaisuus 3 | Ominaisuus 3]]
+## Tärkeimmät ominaisuudet
+| Ominaisuus | Prioriteetti |
+|:-:|:-:|
+|[[Ominaisuus 1 | Ominaisuus 1]]|
+|[[Ominaisuus 2 | Ominaisuus 2]]|
+|[[Ominaisuus 3 | Ominaisuus 3]]|
