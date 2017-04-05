@@ -26,4 +26,19 @@ Sovellus on päällä ja näkymänä on kirjautumissivu, jossa on tyhjät teksti
 
 | Testiaskel | Odotettu tulos |
 |:-:|:-:|
-| Kirjoita tunnukset tekstikenttiin | |
+| 1.Kirjoita tunnukset tekstikenttiin | |
+| 2.Kirjaudu sisään | Oppilas saa oppilasnäkymän, opettaja opettajanäkymän |
+| 3.Kirjaudu ulos | Uloskirjautuminen onnistuu |
+| 4.Toista 5 kertaa | |
+
+### Huomioitava testin aikana
+
+- Tunnusten pitää vastata toisiaan (Käyttätunnus ja salasana)
+- Kirjautumisen jälkeen käyttäjä saa oikean näkymän (Opettaja/oppilas)
+
+### Testin tulos
+
+- Testi onnistuu vaatimusten mukaisesti
+
+
+
