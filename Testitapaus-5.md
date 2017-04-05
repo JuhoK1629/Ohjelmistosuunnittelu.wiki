@@ -18,6 +18,9 @@
 
 Testin tavoitteena on kokeilla, että käyttäjän on mahdollista palauttaa itselleen salasana.
 
+### Linkit
+- Vaatimus: TV003 Salasanan pitää olla vaihdettavissa
+
 ### Alkutilanne
 
 Sovellus on päällä ja näkymänä on kirjautumissivu, jossa on "Unohditko salasanan?" painike.
